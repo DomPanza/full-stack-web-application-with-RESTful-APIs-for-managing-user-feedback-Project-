@@ -1,0 +1,2 @@
+# full-stack-web-application-with-RESTful-APIs-for-managing-user-feedback-Project-
+Designed and developed a full-stack web application with RESTful APIs for managing user feedback. Implemented CRUD operations, input validation, and front-end interfaces, with system behaviour tested using Postman. All as part of mine Database Interface Development modal for Computing Technologies BSc at Ulster University 
